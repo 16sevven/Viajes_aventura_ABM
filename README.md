@@ -139,6 +139,4 @@ Consultar `docs/evidencias_pruebas.md` y `docs/validacion_base_de_datos.md`.
 Para MySQL, repetir el flujo manual en una base de pruebas separada; no se ha verificado un servidor real en esta revisión.
 La semilla contiene cuentas ficticias con contraseña de demostración: no utilizar esta configuración en producción.
 
-## CUENTA ADMIN
-correo: martin.santis@viajes.com
-contraseña: 38869199
+
